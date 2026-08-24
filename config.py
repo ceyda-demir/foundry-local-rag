@@ -1,0 +1,12 @@
+DOCUMENTS_FOLDER = "documents"
+DATABASE_PATH = "database/rag.db"
+
+CHUNK_SIZE = 500
+CHUNK_OVERLAP = 100
+SIMILARITY_THRESHOLD = 0.40
+
+EMBEDDING_MODEL_NAME = "qwen3-embedding-0.6b"
+CHAT_MODEL_NAME = "qwen3.5-2b"
+
+TOP_K = 3
+APP_NAME = "FoundryRAG"
