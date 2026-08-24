@@ -23,13 +23,7 @@ st.set_page_config(
 st.markdown(
     """
     <style>
-        header[data-testid="stHeader"] {
-            display: none;
-        }
-
-        [data-testid="collapsedControl"] {
-            display: none;
-        }
+        
 
         #MainMenu {
             visibility: hidden;
