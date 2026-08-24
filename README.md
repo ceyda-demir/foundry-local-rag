@@ -4,6 +4,12 @@ Foundry Local kullanılarak geliştirilmiş, yerel çalışan bir Retrieval-Augm
 
 Uygulama PDF belgelerini indeksler, kullanıcının sorusuyla ilgili belge parçalarını semantic similarity kullanarak bulur ve yanıtı yerel bir dil modeliyle oluşturur. Modelin genel bilgisinden cevap vermesini azaltmak için yanıtlar bulunan belge parçalarıyla sınırlandırılır.
 
+## Demo Video
+
+Projenin kısa sunumu ve çalışma demosu:
+
+[YouTube Demo Videosu](https://youtu.be/hLP0c1uLkW8)
+
 ## Nasıl Çalışır?
 
 Sistem temel olarak şu akışı izler:
